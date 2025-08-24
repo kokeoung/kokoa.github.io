@@ -84,7 +84,7 @@
     border-radius: 10px;
 }
 
-.open-post__hearg-count {
+.open-post__heart-count {
     background-color: rgba(0, 0, 0, 0.5);
     color: white;
     padding: 5px;
@@ -99,4 +99,22 @@
 
 .open-post__hearg-count span {
     margin-left: 3px;
+}
+
+@keyframes heartBeat {
+    0% {
+       color: white;
+       transform: none;     
+    } 50% {
+        color: tomato;
+        transform: scale(1.5);
+    } 100% {
+        color: white;
+        transform: none;
+    }
+}
+
+.open-post__heart-count:hover i {
+    will-change: transform;
+    animation: heartBeat 2s linear infinite;
 }
